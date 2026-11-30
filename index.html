@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}</style>
+<title>Hoop Privacy</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<style>
+  /* Layout: one reading column; a state-green band names the app, then the Arabic policy, then the English one. */
+  :root {
+    --bg: #F6F6F4; --surface: #FFFFFF; --ink: #141416; --ink2: #4A4A52; --rule: #E2E2E0;
+    --state: #16A34A; --state-ink: #FFFFFF; --accent: #0F7A37;
+    --ar: "IBM Plex Sans Arabic", "Geeza Pro", "Noto Sans Arabic", system-ui, sans-serif;
+    --en: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg: #0B0B0C; --surface: #161617; --ink: #F4F4F5; --ink2: #B4B4BC; --rule: #2A2A2E;
+    --state: #16A34A; --state-ink: #FFFFFF; --accent: #3CE07A; color-scheme: dark } }
+  :root[data-theme="dark"] {
+    --bg: #0B0B0C; --surface: #161617; --ink: #F4F4F5; --ink2: #B4B4BC; --rule: #2A2A2E;
+    --state: #16A34A; --state-ink: #FFFFFF; --accent: #3CE07A; color-scheme: dark }
+
+  body { background: var(--bg); color: var(--ink); font-family: var(--ar); font-size: 16px; line-height: 1.75; }
+  .band { background: var(--state); color: var(--state-ink); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 2.5rem); padding-bottom: 2.25rem; }
+  .wrap { max-width: 44rem; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .band h1 { margin: 0; font-size: 3rem; font-weight: 700; letter-spacing: -0.5px; line-height: 1.1; font-family: var(--en); }
+  .band p { margin: .4rem 0 0; font-size: 1.15rem; font-weight: 600; opacity: .95; }
+  .band nav { margin-top: 1.1rem; display: flex; gap: .6rem; flex-wrap: wrap; }
+  .band nav a { color: var(--state-ink); text-decoration: none; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; padding: .25rem .9rem; font-size: .9rem; font-weight: 600; }
+  .band nav a:hover, .band nav a:focus-visible { background: rgba(255,255,255,.16); outline: none; }
+  main { padding-block: 1.5rem 3rem; }
+  section { padding-block: 1.25rem; }
+  section + section { border-top: 1px solid var(--rule); }
+  h2 { font-size: 1.5rem; margin: 0 0 .25rem; text-wrap: balance; }
+  h3 { font-size: 1.08rem; margin: 1.4rem 0 .3rem; }
+  p, li { color: var(--ink2); max-width: 65ch; }
+  p { margin: .35rem 0; }
+  ul { margin: .35rem 0; padding-inline-start: 1.25rem; }
+  .meta { font-size: .85rem; color: var(--ink2); }
+  .lead { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: .9rem 1.1rem; margin: .9rem 0; color: var(--ink); font-weight: 600; }
+  .tbl { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: start; padding: .5rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; color: var(--ink2); }
+  th { color: var(--ink); font-weight: 600; }
+  .mail { display: inline-block; font-family: var(--en); font-weight: 600; color: var(--accent); user-select: all; direction: ltr; }
+  [lang="en"] { font-family: var(--en); direction: ltr; text-align: left; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+
+<header class="band" dir="rtl">
+  <div class="wrap">
+    <h1>Hoop</h1>
+    <p>سوارك، بياناتك، على جوالك</p>
+    <nav aria-label="الأقسام">
+      <a href="#privacy-ar">سياسة الخصوصية</a>
+      <a href="#support-ar">الدعم</a>
+      <a href="#privacy-en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap" dir="rtl" lang="ar">
+    <section id="privacy-ar">
+      <h2>سياسة الخصوصية</h2>
+      <p class="meta">آخر تحديث: 30 نوفمبر 2026</p>
+      <p class="lead">Hoop يقرأ سوارك عبر البلوتوث ويحفظ كل شيء على جوالك. لا حساب، ولا خوادم تحفظ بياناتك، ولا تتبّع، ولا إعلانات.</p>
+
+      <h3>ما يحفظه التطبيق على جوالك</h3>
+      <ul>
+        <li>بيانات السوار: نبض القلب، والفترات بين النبضات، والحركة، وحرارة الجلد، والخطوات، وحالة الارتداء، وبطارية السوار.</li>
+        <li>ما تُدخله أنت: العمر والجنس والوزن والطول وحاجتك من النوم، واليوميات، وأنواع تمارينك، والمنبّهات، ومدينتك لأوقات الصلاة.</li>
+        <li>الموقع: فقط أثناء تمرين تبدأه أنت، لحساب المسافة والسرعة، ويبقى على الجهاز.</li>
+      </ul>
+      <p>لا يجمع التطبيق معرّفات إعلانية، ولا تحليلات استخدام، ولا تقارير أعطال، ولا جهات اتصال، ولا صوراً.</p>
+
+      <h3>ما يخرج من جوالك</h3>
+      <ul>
+        <li><strong>التحديثات:</strong> يتحقق التطبيق عند فتحه من وجود تحديث لنفسه عبر خدمة Expo Updates. الطلب يحمل رقم إصدار التطبيق ونوع النظام فقط، ولا يحمل أي بيانات صحية أو شخصية. وكأي اتصال بالإنترنت، يرى الخادم عنوان IP لجهازك.</li>
+        <li><strong>النسخة الاحتياطية:</strong> ينشئ التطبيق كل يوم نسخة من بياناتك داخل ملفاته على جوالك. لا تخرج إلا إذا نسختها أنت، مثلاً إلى iCloud Drive، وتخضع حينها لشروط حسابك أنت.</li>
+        <li><strong>تطبيق الصحة (اختياري):</strong> إن فعّلته من الإعدادات، يقرأ التطبيق خطواتك من تطبيق الصحة، ويكتب إليه نومك ونبض راحتك. ولا يحدث هذا إلا بالأذونات التي تمنحها.</li>
+        <li><strong>المشاركة:</strong> ما تشاركه من صور أو ملفات تُرسله أنت عبر ورقة المشاركة في جوالك؛ التطبيق لا يرسل شيئاً لأحد.</li>
+      </ul>
+
+      <h3>الأذونات ولماذا</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>الإذن</th><th>السبب</th></tr></thead>
+        <tbody>
+          <tr><td>البلوتوث، وفي الخلفية</td><td>قراءة السوار، واستمرار نقل بياناته والتطبيق في الخلفية</td></tr>
+          <tr><td>الإشعارات</td><td>المنبّهات، وملخّص الصباح، وتنبيهات البطارية والمزامنة</td></tr>
+          <tr><td>الموقع أثناء الاستخدام</td><td>المسافة والسرعة أثناء تمرين تبدأه</td></tr>
+          <tr><td>الصحة (اختياري)</td><td>قراءة الخطوات وكتابة النوم ونبض الراحة</td></tr>
+          <tr><td>Face ID (اختياري)</td><td>قفل التطبيق إن فعّلت القفل</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>الحذف</h3>
+      <p>بياناتك عندك وحدك. «مسح البيانات» في الإعدادات، أو حذف التطبيق، يزيل كل شيء من جوالك. لا يوجد ما يُحذف على خوادم، لأن بياناتك لا تُرسل إلى أي خادم.</p>
+
+      <h3>ليس جهازاً طبياً</h3>
+      <p>الأرقام والتنبيهات تقديرات من مستشعر معصم لأغراض اللياقة والعافية، وليست تشخيصاً ولا بديلاً عن الطبيب.</p>
+
+      <h3>الأطفال</h3>
+      <p>التطبيق غير موجّه لمن هم دون 13 عاماً.</p>
+
+      <h3>القانون والتواصل</h3>
+      <p>تُعالَج بياناتك على جهازك وفق نظام حماية البيانات الشخصية في المملكة العربية السعودية. ناشر التطبيق: محمد الشيخ (Mohammad ALSHIKH).</p>
+      <p>للأسئلة: <span class="mail" id="mail-ar">sakmo2359@gmail.com</span></p>
+    </section>
+
+    <section id="support-ar">
+      <h2>الدعم</h2>
+      <p>Hoop تطبيق مستقل، غير تابع لأي شركة مصنّعة للأساور، ويحتاج سواراً متوافقاً تملكه.</p>
+      <h3>أسئلة شائعة</h3>
+      <ul>
+        <li><strong>لا تصل البيانات:</strong> تأكد أن البلوتوث مفعّل والسوار قريب، ثم افتح التطبيق دقيقة. تنتقل البيانات في الخلفية تلقائياً.</li>
+        <li><strong>انتقلت لجوال جديد:</strong> انسخ آخر ملف من «الملفات ← على الآيفون ← Hoop ← Backups» إلى iCloud Drive، ثم استرجعه من الإعدادات في الجوال الجديد.</li>
+        <li><strong>لا يظهر النوم:</strong> يحتاج التطبيق بيانات الحركة من السوار. البس السوار ليلة كاملة واترك التطبيق يزامن صباحاً.</li>
+      </ul>
+      <p>تواصل معنا: <span class="mail" id="mail-ar2">sakmo2359@gmail.com</span></p>
+    </section>
+  </div>
+
+  <div class="wrap" lang="en">
+    <section id="privacy-en">
+      <h2>Privacy Policy</h2>
+      <p class="meta">Last updated: 30 November 2026</p>
+      <p class="lead">Hoop reads your strap over Bluetooth and keeps everything on your phone. No account, no servers holding your data, no tracking, no ads.</p>
+
+      <h3>What the app keeps on your phone</h3>
+      <ul>
+        <li>Strap data: heart rate, beat-to-beat intervals, movement, skin temperature, steps, wear state and strap battery.</li>
+        <li>What you enter: age, sex, weight, height and sleep need; journal entries; workout types; alarms; your city for prayer times.</li>
+        <li>Location: only during a workout you start, for distance and pace, kept on the device.</li>
+      </ul>
+      <p>The app collects no advertising identifiers, usage analytics, crash reports, contacts or photos.</p>
+
+      <h3>What leaves your phone</h3>
+      <ul>
+        <li><strong>Updates:</strong> when opened, the app checks for an update to itself through Expo Updates. The request carries only the app version and platform — no health or personal data. As with any internet connection, the server sees your device's IP address.</li>
+        <li><strong>Backup:</strong> the app writes a daily copy of your data into its own files on your phone. It leaves only if you copy it out, for example to iCloud Drive, under your own account's terms.</li>
+        <li><strong>Apple Health (optional):</strong> if you turn it on in Settings, the app reads your steps from Health and writes your sleep and resting heart rate to it, under the permissions you grant.</li>
+        <li><strong>Sharing:</strong> images or files you share are sent by you through your phone's share sheet; the app sends nothing to anyone.</li>
+      </ul>
+
+      <h3>Permissions and why</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Permission</th><th>Reason</th></tr></thead>
+        <tbody>
+          <tr><td>Bluetooth, incl. background</td><td>Reading the strap; continuing the transfer while the app is in the background</td></tr>
+          <tr><td>Notifications</td><td>Alarms, the morning summary, battery and sync reminders</td></tr>
+          <tr><td>Location while in use</td><td>Distance and pace during a workout you start</td></tr>
+          <tr><td>Health (optional)</td><td>Reading steps; writing sleep and resting heart rate</td></tr>
+          <tr><td>Face ID (optional)</td><td>Locking the app if you turn the lock on</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>Deletion</h3>
+      <p>Your data is yours alone. "Clear data" in Settings, or deleting the app, removes everything from your phone. There is nothing to delete on servers, because your data is never sent to one.</p>
+
+      <h3>Not a medical device</h3>
+      <p>Numbers and alerts are estimates from a wrist sensor for fitness and wellness; they are not a diagnosis nor a substitute for a physician.</p>
+
+      <h3>Children</h3>
+      <p>The app is not directed at children under 13.</p>
+
+      <h3>Law and contact</h3>
+      <p>Your data is processed on your device in line with Saudi Arabia's Personal Data Protection Law. Publisher: Mohammad ALSHIKH.</p>
+      <p>Questions: <span class="mail" id="mail-en">sakmo2359@gmail.com</span></p>
+    </section>
+
+    <section id="support-en">
+      <h2>Support</h2>
+      <p>Hoop is an independent app, affiliated with no strap manufacturer, and needs a compatible strap you own.</p>
+      <ul>
+        <li><strong>No data arriving:</strong> check Bluetooth is on and the strap is near, then open the app for a minute. Data transfers in the background on its own.</li>
+        <li><strong>New phone:</strong> copy the latest file from Files → On My iPhone → Hoop → Backups to iCloud Drive, then restore it from Settings on the new phone.</li>
+        <li><strong>No sleep shown:</strong> sleep needs the strap's movement data. Wear it through the night and let the app sync in the morning.</li>
+      </ul>
+      <p>Contact: <span class="mail" id="mail-en2">sakmo2359@gmail.com</span></p>
+    </section>
+  </div>
+</main>
+</body>
+</html>
